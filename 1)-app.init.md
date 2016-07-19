@@ -2,4 +2,4 @@ If you have some global functions which should be called before framework you ca
 
 Usage:
 
-`app.init(function() { /* hey! I want to set init some external libraries! */ });`
+`app.init(function() { /* hey! I want to init some external libraries! */ });`
