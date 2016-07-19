@@ -9,6 +9,7 @@ Restricted names:
 * $data
 
 Predefined names:
+* $notify
 * $websocket
 * $interval
 * $delay
