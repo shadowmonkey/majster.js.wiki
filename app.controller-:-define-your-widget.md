@@ -4,7 +4,11 @@ To define new widget we use _app.controller_ with 3 arguments:
 3. function controlled widget with arguments
 
 Usage:
+
 `app.controller('widgetName', ['$element', '$data'], function($element, $data) { 
 /* some functionality */
 });`
+
+Restricted names:
+* app-scan
 
